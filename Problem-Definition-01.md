@@ -14,5 +14,18 @@
 ## 1.2 Basic survey and requirements
 |Sl.no|Observation from Surveys|Requirements|
 |-|-|-|
-|
+|1.|Weight of Machine|It should be easy to carry and transportable|
+|2.|No of operations |The Machine should work fine for 8 to 10 attempts|
+|3.|Cost|Machine should be built with minimum budget|
+|4.|No of discs to be thrown|The machine should throw one by one with a time delay|
+|5.|Materials to be used|Materials used to build ,must be non toxic and light weight|
+
+## 1.3 Identifying client's Objectives
+|Sl.no|Objectives|
+|-|-|
+|1.|Machine should be Semi-automatic|
+|2.|Machine should be portable|
+|3.|Machine should be user friendly|
+|4.|Machine should be hygenic|
+
                                  
