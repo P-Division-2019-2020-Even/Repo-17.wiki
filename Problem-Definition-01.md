@@ -1,0 +1,18 @@
+## 1.1 Question and answer
+|Sl.no|Question|Answer|Objective/Constraint/Function|
+|-|--------|------|---------|
+|1.|Should the machine be automatic or manual?|The machine should be semiautomatic|Objective|
+|2.|Machine should be fixed or portable?|The machine should be portable|Objective|
+|3.|What should be the weight of the Machine|Less than 2kgs|Constraint|
+|4.|What should be the dimensions of Machine?|1.5ft X 1.5ft X 1.5Ft|Constraint|
+|5.|What should be the size of Discs?|_____|Constraint|
+|6.|Should the Machine be user friendly?|Yes|Objective|
+|7.|Upto what maximum distance should the disc travel?|Around 10-15m|Function|
+|8.|What other features expected?|Storing of Discs And Adjustible angle,speed|Function|
+|9.|How much Machine can cost?|within 3000-4000|Constraint|
+
+## 1.2 Basic survey and requirements
+|Sl.no|Observation from Surveys|Requirements|
+|-|-|-|
+|
+                                 
