@@ -9,7 +9,13 @@
 |5.|Rotation of primary disc|
 |6.|Dispense the disc|
 
-## Function tree
+## 2.2 Function tree
+
+![tree](https://github.com/P-Division-2019-2020-Even/Repo-17/blob/master/flow02.JPG)
+
+## 2.3 Functional Clustering
+
+
 
 
 
