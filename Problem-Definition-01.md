@@ -41,6 +41,8 @@
 |Sl.no|Functions|
 |-|-|
 |1.|Store the discs|
-|2.|
+|2.|Dispense the Disc|
+|3.|Their should be a time delay between Discs|
+|4.|Adjustings based on angles and speed|
 
                                  
