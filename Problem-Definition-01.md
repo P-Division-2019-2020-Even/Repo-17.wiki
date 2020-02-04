@@ -28,4 +28,19 @@
 |3.|Machine should be user friendly|
 |4.|Machine should be hygenic|
 
+
+## 1.4 Identify Constraints
+|Sl.no|Constraints|
+|-|-|
+|1.|Machine should be less weighted.|
+|2.|IT must be made up of non-toxic material.|
+|3.|The machine should be durable for 8-10 uses.|
+|4.|Cost of the machine should be within 3000-4000.|
+
+## 1.5 Establish Functions
+|Sl.no|Functions|
+|-|-|
+|1.|Store the discs|
+|2.|
+
                                  
