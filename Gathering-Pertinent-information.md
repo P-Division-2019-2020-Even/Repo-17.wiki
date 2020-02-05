@@ -25,3 +25,6 @@ fig 1
 ![fig 2](https://i.ytimg.com/vi/0rFILFGE1TU/maxresdefault.jpg)
 fig 2
 
+## List of Some Basic Components Needed
+
+![table](https://github.com/P-Division-2019-2020-Even/Repo-17/blob/master/table.JPG)
