@@ -24,6 +24,6 @@
 4. casing
 
 
-![morphological chart](blob:https://web.whatsapp.com/f6dbccc6-f096-4f65-99e8-3ce4edd132ba)
+
 
  
