@@ -26,5 +26,11 @@
 ## Morphological chart
 ![morph](https://github.com/P-Division-2019-2020-Even/Repo-17/blob/master/morph.PNG)
 
- ### Design 1
+### Design 1
 ![1](https://github.com/P-Division-2019-2020-Even/Repo-17/blob/master/1.jpg)
+### Design 2
+![2](https://github.com/P-Division-2019-2020-Even/Repo-17/blob/master/2.jpg)
+### Design 3
+![3](https://github.com/P-Division-2019-2020-Even/Repo-17/blob/master/3.jpg)
+### Design 4
+![4](https://github.com/P-Division-2019-2020-Even/Repo-17/blob/master/4.jpg)
