@@ -23,7 +23,7 @@
 3. Throwing
 4. casing
 
-
-
+## Morphological chart
+![morph](https://github.com/P-Division-2019-2020-Even/Repo-17/blob/master/morph.PNG)
 
  
