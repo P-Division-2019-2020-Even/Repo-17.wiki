@@ -5,18 +5,17 @@
 |2.|Machine should be fixed or portable?|The machine should be portable|Objective|
 |3.|What should be the weight of the Machine|Less than 2kgs|Constraint|
 |4.|What should be the dimensions of Machine?|1.5ft X 1.5ft X 1.5Ft|Constraint|
-|5.|What should be the size of Discs?|_____|Constraint|
-|6.|Should the Machine be user friendly?|Yes|Objective|
-|7.|Upto what maximum distance should the disc travel?|Around 10-15m|Function|
-|8.|What other features expected?|Storing of Discs And Adjustible angle,speed|Function|
-|9.|How much Machine can cost?|within 3500|Constraint|
+|5.|Should the Machine be user friendly?|Yes|Objective|
+|6.|Upto what maximum distance should the disc travel?|Around 10-15m|Function|
+|7.|What other features expected?|Storing of Discs And Adjustible angle,speed|Function|
+|8.|How much Machine can cost?|within 3500|Constraint|
 
 ## 1.2 Basic survey and requirements
 |Sl.no|Observation from Surveys|Requirements|
 |-|-|-|
 |1.|Weight of Machine|It should be easy to carry and transportable|
 |2.|No of operations |The Machine should be able to store 8 to 10 discs|
-|3.|Cost|Machine should be built with minimum budget|
+|3.|Cost|Machine should be built within 3000-4000 budget|
 |4.|No of discs to be thrown|The machine should throw one by one with a time delay|
 |5.|Materials to be used|Materials used to build ,must be non toxic and light weight|
 
@@ -35,7 +34,7 @@
 |1.|Machine should be less weighted.|
 |2.|IT must be made up of non-toxic material.|
 |3.|The machine should be able to store 8-10 discs.|
-|4.|Cost of the machine should be within 3500.|
+|4.|Cost of the machine should be within 3000-4000.|
 
 ## 1.5 Establish Functions
 |Sl.no|Functions|
